@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO Dasar -->
+  <title>Berlian Seva Astryana-Portfolio</title>
+  <meta name="description" content="Portfolio Software Engineer." />
+  <meta name="author" content="Berlian Seva Astryana" />
+  <meta property="og:title" content="Berlian Seva Astryana — Portfolio" />
+  <meta property="og:description" content="Portfolio Software Engineer." />
+  <meta property="og:type" content="website" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!--  NAVBAR  -->
+  <nav class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="nav-logo"><span class="dot"></span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+          <i class="fas fa-moon" id="themeIcon"></i>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HOME  -->
+  <section class="hero" id="home">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <p class="hero-greeting fade-up">Halo, perkenalkan saya</p>
+        <h1 class="hero-name fade-up delay-1">Berlian<br /><em>Seva Astryana</em></h1>
+        <p class="hero-role fade-up delay-2">
+          <span class="role-tag"><i class="fas fa-code"></i> Mobile Developer</span>
+          <span class="role-tag"><i class="fas fa-paint-brush"></i> UI/UX Designer</span>
+        </p>
+        <p class="hero-desc fade-up delay-3">
+          Passionate on mobile development and UI/UX design, continuously learning to build functional and well-integrated applications.
+        </p>
+        <div class="hero-cta fade-up delay-4">
+          <a href="#portfolio" class="btn btn-primary">Lihat Portfolio</a>
+          <a href="#contact" class="btn btn-outline">Hubungi Saya</a>
+        </div>
+      </div>
+      <div class="hero-visual fade-up delay-2">
+        <div class="hero-image-wrap">
+          <!-- foto -->
+          <img src="Aset\profile.jpeg" alt="Foto Profil" class="hero-img" />
+          <div class="hero-badge">
+            <i class="fas fa-code"></i>
+            <span>Open to Work</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <a href="#about"><i class="fas fa-chevron-down"></i></a>
+    </div>
+  </section>
+
+  <!--  ABOUT  -->
+<section class="about section" id="about">
+  <div class="container">
+    <div class="about-center fade-up">
+      <span class="section-label">About me</span>
+      <p class="about-body">
+        Saya Berlian Seva Astryana, mahasiswa S1 Software Engineering di Telkom University Purwokerto yang memiliki ketertarikan di bidang pengembangan aplikasi mobile dan UI/UX Design. Dalam perjalanan belajar saya, saya telah mengerjakan beberapa project yang mencakup pengembangan aplikasi Android menggunakan Kotlin dan Flutter, integrasi REST API untuk menghubungkan frontend dengan backend, serta pengelolaan database seperti MySQL dan PostgreSQL. Selain pengembangan, saya juga aktif merancang antarmuka aplikasi dan website mulai dari wireframe, user flow, hingga prototype interaktif menggunakan Figma dengan fokus pada kemudahan penggunaan. Saya terus belajar dan berkembang, khususnya dalam membangun sistem yang tidak hanya berjalan dengan baik secara teknis, tetapi juga memberikan pengalaman yang nyaman bagi pengguna.
+      </p>
+      <div class="about-info">
+        <div class="info-item">
+          <i class="fas fa-map-marker-alt"></i>
+          <span>Purwokerto, Jawa Tengah</span>
+        </div>
+        <div class="info-item">
+          <i class="fas fa-graduation-cap"></i>
+          <span>Software Engineering Student</span>
+        </div>
+      </div>
+      <a href="#" class="btn btn-primary" download>
+        <i class="fas fa-download"></i> Download CV
+      </a>
+    </div>
+  </div>
+</section>
+
+  <!--  PORTFOLIO  -->
+  <section class="portfolio section" id="portfolio">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Portfolio <em>Showcase</em></h2>
+      </div>
+
+      <!-- Filter Tabs -->
+      <div class="portfolio-filter fade-up">
+        <button class="filter-btn active" data-filter="all">Semua</button>
+        <button class="filter-btn" data-filter="project">Projects</button>
+        <button class="filter-btn" data-filter="techstack">Tech Stack</button>
+        <button class="filter-btn" data-filter="certificate">Certificates</button>
+      </div>
+
+      <!-- Portfolio Grid -->
+      <div class="portfolio-grid" id="portfolioGrid">
+
+        <!-- PROJECT CARDS -->
+        <div class="port-card fade-up" data-category="project">
+          <div class="port-card-img">
+            <!-- mockup project -->
+            <img src="Aset\mockup tpqsmart.png" alt="Project 1" />
+            <span class="port-badge project">Project</span>
+          </div>
+          <div class="port-card-body">
+            <h3>TPQSmart</h3>
+            <p>Aplikasi mobile dan web untuk digitalisasi pengelolaan TPQ, mencakup pencatatan kehadiran dan pemantauan perkembangan siswa.</p>
+            <div class="port-tags">
+              <span>Flutter</span><span>MySQL</span><span>Ngrok</span><span>Figma</span>
+            </div>
+            <div class="port-links">
+              <a href="#" class="port-link"><i class="fab fa-github"></i> GitHub</a>
+              <a href="#" class="port-link"><i class="fas fa-external-link-alt"></i> Demo</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="port-card fade-up delay-1" data-category="project">
+          <div class="port-card-img">
+            <img src="Aset\Ongoing.png" alt="Project 2" />
+            <span class="port-badge project">Project</span>
+          </div>
+          <div class="port-card-body">
+            <h3>ParkiRin</h3>
+            <p>Sistem manajemen parkir berbasis multiplatform yang menghubungkan empat client app melalui KrakenD API Gateway ke beberapa microservices, terintegrasi dengan payment gateway dan WhatsApp API. </p>
+            <div class="port-tags">
+              <span>Kotlin</span><span>Android Studio</span><span>Docker</span><span>PostgreSQL</span><span>KrakenD</span>
+            </div>
+            <div class="port-links">
+              <a href="#" class="port-link"><i class="fab fa-github"></i> GitHub</a>
+              <a href="#" class="port-link"><i class="fas fa-external-link-alt"></i> Demo</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="port-card fade-up delay-2" data-category="project">
+          <div class="port-card-img">
+            <img src="Aset\Halaman Beranda Perpus.png" alt="Project 3" />
+            <span class="port-badge project">Project</span>
+          </div>
+          <div class="port-card-body">
+            <h3>Redesign Website Perpusda Banyumas</h3>
+            <p>Perancangan ulang antarmuka website perpustakaan daerah Banyumas menggunakan Figma, meliputi pembuatan wireframe, user flow, dan prototype dengan fokus pada kemudahan navigasi dan konsistensi tampilan.</p>
+            <div class="port-tags">
+              <span>Figma</span>
+            </div>
+            <div class="port-links">
+              <a href="#" class="port-link"><i class="fab fa-github"></i> GitHub</a>
+              <a href="#" class="port-link"><i class="fas fa-external-link-alt"></i> Demo</a>
+            </div>
+          </div>
+        </div>
+
+                <div class="port-card fade-up delay-2" data-category="project">
+          <div class="port-card-img">
+            <img src="Aset\Screenshot 2026-06-04 003006.png" alt="Project 3" />
+            <span class="port-badge project">Project</span>
+          </div>
+          <div class="port-card-body">
+            <h3>Redesign Website Tomoro Coffee</h3>
+            <p>Perancangan ulang landing page Tomoro Coffee menggunakan Figma, mencakup pembuatan wireframe, user flow, dan prototype dengan fokus pada peningkatan pengalaman pengguna dan konsistensi identitas brand.</p>
+            <div class="port-tags">
+              <span>Figma</span>
+            </div>
+            <div class="port-links">
+              <a href="#" class="port-link"><i class="fab fa-github"></i> GitHub</a>
+              <a href="#" class="port-link"><i class="fas fa-external-link-alt"></i> Demo</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- ── TECH STACK CARDS ── -->
+         <div class="port-card port-card--tech fade-up" data-category="techstack">
+  <span class="port-badge techstack">Tech Stack</span>
+  <div class="tech-grid">
+    <div class="tech-item">
+      <div class="tech-icon-wrap">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" alt="Kotlin">
+      </div>
+      <span>Kotlin</span>
+    </div>
+    <div class="tech-item">
+      <div class="tech-icon-wrap">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg" alt="Android Studio">
+      </div>
+      <span>Android Studio</span>
+    </div>
+    <div class="tech-item">
+      <div class="tech-icon-wrap">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" alt="Flutter">
+      </div>
+      <span>Flutter</span>
+    </div>
+    <div class="tech-item">
+      <div class="tech-icon-wrap">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML">
+      </div>
+      <span>HTML</span>
+    </div>
+    <div class="tech-item">
+      <div class="tech-icon-wrap">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS">
+      </div>
+      <span>CSS</span>
+    </div>
+    <div class="tech-item">
+      <div class="tech-icon-wrap">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript">
+      </div>
+      <span>JavaScript</span>
+    </div>
+    <div class="tech-item">
+      <div class="tech-icon-wrap">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git">
+      </div>
+      <span>Git</span>
+    </div>
+    <div class="tech-item">
+      <div class="tech-icon-wrap">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub">
+      </div>
+      <span>GitHub</span>
+    </div>
+    <div class="tech-item">
+      <div class="tech-icon-wrap">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VSCode">
+      </div>
+      <span>VSCode</span>
+    </div>
+    <div class="tech-item">
+      <div class="tech-icon-wrap">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL">
+      </div>
+      <span>PostgreSQL</span>
+    </div>
+    <div class="tech-item">
+      <div class="tech-icon-wrap">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL">
+      </div>
+      <span>MySQL</span>
+    </div>
+    <div class="tech-item">
+      <div class="tech-icon-wrap">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker">
+      </div>
+      <span>Docker</span>
+    </div>
+    <div class="tech-item">
+      <div class="tech-icon-wrap">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="Figma">
+      </div>
+      <span>Figma</span>
+    </div>
+    <div class="tech-item">
+      <div class="tech-icon-wrap">
+        <img src="https://avatars.githubusercontent.com/u/7190234?s=200&v=4" alt="Ngrok">
+      </div>
+      <span>Ngrok</span>
+    </div>
+  </div>
+</div>
+
+
+        <!-- CERTIFICATE CARDS -->
+        <div class="port-card fade-up" data-category="certificate">
+          <div class="port-card-img">
+            <img src="https://placehold.co/600x380/1e3a5f/ffffff?text=Certificate+1" alt="Certificate 1" />
+            <span class="port-badge certificate">Certificate</span>
+          </div>
+          <div class="port-card-body">
+            <h3>AWS Cloud Practitioner Essentials</h3>
+            <p>Sertifikasi dasar cloud computing dari Amazon Web Services, mencakup konsep inti, layanan, dan keamanan AWS.</p>
+            <div class="port-tags">
+              <span>Cloud</span><span>AWS</span><span>2024</span>
+            </div>
+            <div class="port-links">
+              <a href="#" class="port-link"><i class="fas fa-certificate"></i> Lihat Sertifikat</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="port-card fade-up delay-1" data-category="certificate">
+          <div class="port-card-img">
+            <img src="https://placehold.co/600x380/2d3748/63b3ed?text=Certificate+2" alt="Certificate 2" />
+            <span class="port-badge certificate">Certificate</span>
+          </div>
+          <div class="port-card-body">
+            <h3>Dicoding — Belajar Membuat Aplikasi Web</h3>
+            <p>Program intensif pengembangan web front-end menggunakan HTML, CSS, JavaScript, dan best practices modern.</p>
+            <div class="port-tags">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span>
+            </div>
+            <div class="port-links">
+              <a href="#" class="port-link"><i class="fas fa-certificate"></i> Lihat Sertifikat</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT  -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Mari Terhubung</span>
+        <h2 class="section-title">Hubungi <em>Saya</em></h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info fade-up">
+          <div class="contact-channels">
+            <a href="mailto:email@kamu.com" class="channel-card">
+              <div class="channel-icon"><i class="fas fa-envelope"></i></div>
+              <div>
+                <strong>Email</strong>
+                <span>berlianseva12@gmail.com</span>
+              </div>
+            </a>
+            <a href="https://linkedin.com/in/berlian-seva-astryana-b1a5033a4" target="_blank" class="channel-card">
+              <div class="channel-icon linkedin"><i class="fab fa-linkedin-in"></i></div>
+              <div>
+                <strong>LinkedIn</strong>
+                <span>linkedin.com/in/berlian-seva-astryana</span>
+              </div>
+            </a>
+            <a href="https://github.com/onyooooon" target="_blank" class="channel-card">
+              <div class="channel-icon github"><i class="fab fa-github"></i></div>
+              <div>
+                <strong>GitHub</strong>
+                <span>github.com/onyooooon</span>
+              </div>
+            </a>
+            <a href="https://wa.me/6281390151219" target="_blank" class="channel-card">
+              <div class="channel-icon whatsapp"><i class="fab fa-whatsapp"></i></div>
+              <div>
+                <strong>WhatsApp</strong>
+                <span>+62 813-9015-1219</span>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="contact-form-wrap fade-up delay-1">
+          <form class="contact-form" id="contactForm">
+            <div class="form-group">
+              <label for="name">Nama Lengkap</label>
+              <input type="text" id="name" name="name" placeholder="Masukkan nama kamu" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="email@kamu.com" required />
+            </div>
+            <div class="form-group">
+              <label for="subject">Subjek</label>
+              <input type="text" id="subject" name="subject" placeholder="Topik pesan kamu" />
+            </div>
+            <div class="form-group">
+              <label for="message">Pesan</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tulis pesanmu di sini..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              <i class="fas fa-paper-plane"></i> Kirim Pesan
+            </button>
+            <p class="form-note" id="formNote"></p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">© 2026 <strong>Onyon</strong>
+      <div class="footer-socials">
+        <a href="https://github.com/onyooooon" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="https://linkedin.com/in/berlian-seva-astryana-b1a5033a4" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="mailto:berlianseva12@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
